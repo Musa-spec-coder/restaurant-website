@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Restaurant Reservation</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="css/reservation.css" />
+  </head>
+
+  <body>
+    <main class="reservation-container">
+      <h1>Restaurant Reservation</h1>
+
+      <p class="intro">
+        Welcome! Reserve your table by completing the form below.
+      </p>
+
+      <form id="reservationForm" novalidate>
+        <!-- NAME -->
+        <div class="form-group">
+          <label for="name">Full Name</label>
+
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            aria-describedby="nameError"
+          />
+
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <!-- EMAIL -->
+        <div class="form-group">
+          <label for="email">Email Address</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@gmail.com"
+            autocomplete="email"
+            aria-describedby="emailError"
+          />
+
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <!-- PHONE -->
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="0712345678"
+            autocomplete="tel"
+            aria-describedby="phoneError"
+          />
+
+          <small class="error" id="phoneError"></small>
+        </div>
+
+        <!-- DATE -->
+        <div class="form-group">
+          <label for="date">Reservation Date</label>
+
+          <input
+            type="date"
+            id="date"
+            name="date"
+            aria-describedby="dateError"
+          />
+
+          <small class="error" id="dateError"></small>
+        </div>
+
+        <!-- TIME -->
+        <div class="form-group">
+          <label for="time">Reservation Time</label>
+
+          <input
+            type="time"
+            id="time"
+            name="time"
+            aria-describedby="timeError"
+          />
+
+          <small class="error" id="timeError"></small>
+        </div>
+
+        <!-- GUESTS -->
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+
+          <input
+            type="number"
+            id="guests"
+            name="guests"
+            placeholder="Enter number of guests"
+            min="1"
+            max="10"
+            step="1"
+            aria-describedby="guestsError"
+          />
+
+          <small class="error" id="guestsError"></small>
+        </div>
+
+        <!-- SPECIAL REQUESTS -->
+        <div class="form-group">
+          <label for="requests"> Special Requests (Optional) </label>
+
+          <textarea
+            id="requests"
+            name="requests"
+            rows="4"
+            placeholder="Any special requests?"
+          ></textarea>
+        </div>
+
+        <!-- SUBMIT BUTTON -->
+        <button type="submit">Book Reservation</button>
+
+        <!-- SUCCESS MESSAGE -->
+        <div
+          id="successMessage"
+          class="success-message"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></div>
+      </form>
+    </main>
+
+    <!-- Connect JavaScript -->
+    <script src="js/reservation.js"></script>
+  </body>
+</html>
