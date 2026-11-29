@@ -1,0 +1,171 @@
+/* GENERAL PAGE SETTINGS */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* MAIN CONTAINER */
+
+.reservation-container {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* HEADINGS */
+
+h1 {
+  text-align: center;
+  color: #263b32;
+}
+
+.intro {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* FORM GROUPS */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* LABELS */
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+/* INPUTS AND TEXTAREA */
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+
+  border: 1px solid #ccc;
+  border-radius: 6px;
+
+  font-size: 15px;
+  font-family: inherit;
+}
+
+/* FOCUS STATE */
+
+input:focus,
+textarea:focus {
+  outline: none;
+
+  border-color: #27845b;
+
+  box-shadow: 0 0 4px rgba(39, 132, 91, 0.4);
+}
+
+/* ERROR STATE */
+
+input.invalid,
+textarea.invalid {
+  border: 1px solid #d93025;
+  background-color: #fff8f8;
+}
+
+/* ERROR MESSAGES */
+
+.error {
+  display: block;
+
+  color: #d93025;
+
+  font-size: 13px;
+
+  margin-top: 5px;
+
+  min-height: 16px;
+}
+
+/* SUBMIT BUTTON */
+
+button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: #263b32;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: background-color 0.3s;
+}
+
+/* BUTTON HOVER */
+
+button:hover {
+  background-color: #3c634e;
+}
+
+/* BUTTON FOCUS */
+
+button:focus-visible {
+  outline: 3px solid #27845b;
+  outline-offset: 3px;
+}
+
+/* SUCCESS MESSAGE */
+
+.success-message {
+  margin-top: 20px;
+
+  padding: 15px;
+
+  border-radius: 6px;
+
+  background-color: #e4f5e9;
+
+  color: #176b35;
+
+  text-align: center;
+
+  font-weight: bold;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .reservation-container {
+    margin: 15px auto;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
