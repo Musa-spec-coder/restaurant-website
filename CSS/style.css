@@ -1,0 +1,99 @@
+:root {
+  --color-bg: #f2f5f1;
+  --color-surface: #ffffff;
+  --color-text: #17262b;
+  --color-muted: #55656a;
+  --color-primary: #1f4d47;
+  --color-primary-dark: #163832;
+  --color-accent: #e0a526;
+  --color-line: #cfd8d3;
+ 
+  --font-heading: "Young Serif", Georgia, serif;
+  --font-body: "Figtree", "Segoe UI", Arial, sans-serif;
+ 
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+ 
+  --max-width: 68rem;
+  --radius: 4px;
+}
+ 
+/* ---------- Base and typography ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+ 
+[hidden] { display: none !important; }
+ 
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+ 
+main { flex: 1; padding-block: var(--space-4); }
+ 
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0 0 var(--space-2);
+}
+h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); }
+h2 { font-size: clamp(1.5rem, 3.5vw, 2.25rem); }
+h3 { font-size: 1.25rem; }
+p  { margin: 0 0 var(--space-2); max-width: 65ch; }
+ 
+a { color: var(--color-primary); }
+ 
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+ 
+/* ---------- Layout grid ---------- */
+.container {
+  width: min(100% - 2rem, var(--max-width));
+  margin-inline: auto;
+}
+ 
+.grid { display: grid; gap: var(--space-3); }
+ 
+/* ---------- Navigation ---------- */
+.site-header {
+  background: var(--color-primary);
+  color: #fff;
+}
+ 
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+  padding-block: var(--space-2);
+}
+ 
+.nav__logo {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: #fff;
+  text-decoration: none;
+}
+ 
+.nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+ 
