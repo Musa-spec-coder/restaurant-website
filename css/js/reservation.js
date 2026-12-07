@@ -23,8 +23,8 @@ const successMessage = document.getElementById("successMessage");
 // These are example hours.
 // Confirm the actual restaurant hours with your team.
 
-const OPENING_TIME = "09:00";
-const CLOSING_TIME = "21:00";
+const OPENING_TIME = "08:00";
+const CLOSING_TIME = "22:00";
 
 // 3. GET TODAY'S LOCAL DATE
 
