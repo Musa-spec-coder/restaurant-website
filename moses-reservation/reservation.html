@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Mucade Restaurant | Reservations</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="css/reservation.css" />
+
+    <!-- Connect JavaScript -->
+    <script src=js/reservation.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header class="navbar">
+      <div class="logo">MUCADE</div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="reservation.html" class="active">Reservations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Reservation Section -->
+    <main class="reservation-section">
+      <div class="reservation-container">
+        <div class="reservation-heading">
+          <p class="subtitle">WELCOME TO MUCADE</p>
+
+          <h1>Reserve Your Table</h1>
+
+          <p>
+            Experience exceptional dining at Mucade. Book your table and let us
+            make your visit special.
+          </p>
+        </div>
+
+        <!-- Reservation Form -->
+        <form id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your phone number"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+
+              <select id="guests" name="guests" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+                <option value="9">9 Guests</option>
+                <option value="10">10 Guests</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Reservation Date</label>
+
+              <input type="date" id="date" name="date" required />
+            </div>
+
+            <div class="form-group">
+              <label for="time">Reservation Time</label>
+
+              <select id="time" name="time" required>
+                <option value="">Select time</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="14:00">2:00 PM</option>
+                <option value="15:00">3:00 PM</option>
+                <option value="16:00">4:00 PM</option>
+                <option value="17:00">5:00 PM</option>
+                <option value="18:00">6:00 PM</option>
+                <option value="19:00">7:00 PM</option>
+                <option value="20:00">8:00 PM</option>
+                <option value="21:00">9:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="requests">Special Requests</label>
+
+            <textarea
+              id="requests"
+              name="requests"
+              rows="4"
+              placeholder="Any special requests? (Optional)"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="reserve-btn">BOOK A TABLE</button>
+
+          <p id="message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Mucade Restaurant. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
